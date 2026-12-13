@@ -1,0 +1,3 @@
+﻿method,cases,detected,amplitude_within_3db,detected_and_amp_pass,median_abs_amplitude_error_db,cases_with_new_peaks,new_off_target_peaks
+Original,72,62,10,10,8.114541664160562,0,0
+SVA,72,38,36,36,3.733122812481221,0,0
