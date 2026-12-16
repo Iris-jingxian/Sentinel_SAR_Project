@@ -1,0 +1,13 @@
+dataset,method,cases,detected,passed,new_peaks
+weak_cases,Original,72,62,10,0
+weak_cases,SVA,72,38,36,0
+weak_cases,RSVA,72,40,36,0
+weak_cases,NoRSVA,72,46,6,22
+weak_cases,MaskCNN,72,48,10,24
+weak_cases,Fusion,72,40,14,4
+additional36,Original,36,31,10,0
+additional36,SVA,36,34,26,1
+additional36,RSVA,36,30,24,1
+additional36,NoRSVA,36,28,4,0
+additional36,MaskCNN,36,32,15,0
+additional36,Fusion,36,28,14,0

@@ -1,0 +1,16 @@
+{
+  "weight_sha256": "9d2cdb77099c92efbd90e74ff347824ea28e7329da80e3dfad9e40152f9cc9f7",
+  "manifest_sha256": "25fca310d95039b795cbcac43cb12fb951b827be7d7931505d4905741af1573f",
+  "reload_max_abs_error": 0.0,
+  "gradient_tensor_count": 12,
+  "gradient_max_relative_error": 1.4423173405771646e-09,
+  "test_metrics": {
+    "mse": 0.013261729785730755,
+    "positive_mse": 0.03358887048650756,
+    "background_mse": 0.010954661669384922,
+    "balanced_mse": 0.02227176607794624,
+    "positive_count": 592,
+    "count": 5808,
+    "negative_prediction_count": 0
+  }
+}
