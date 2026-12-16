@@ -1,0 +1,2 @@
+# The verification record stores a SHA-256 digest of the adapter file.
+adapter.py -text

@@ -1,0 +1,11 @@
+numpy==2.3.4
+scipy==1.16.3
+matplotlib==3.10.7
+torch==2.8.0
+streamlit==1.49.1
+pandas==2.3.3
+Pillow
+tifffile==2025.8.28
+hdf5storage==0.2.2
+h5py==3.14.0
+sentinel1decoder==2.1.0
