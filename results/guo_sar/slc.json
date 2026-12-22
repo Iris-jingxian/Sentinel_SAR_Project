@@ -1,0 +1,29 @@
+{
+  "file": "s1a-s2-slc-vh-20250303t140022-20250303t140047-058141-072e7e-001",
+  "numberOfLines": 39297,
+  "numberOfSamples": 20104,
+  "step": 1,
+  "rangePixelSpacing": 1.797091,
+  "azimuthPixelSpacing": 4.22136,
+  "rangeSamplingRate": 83410493.86666667,
+  "radarFrequency": 5405000454.33435,
+  "prf": 1612.801196235981,
+  "pass": "Descending",
+  "wavelength": 0.05546576,
+  "row_axis": "azimuth",
+  "col_axis": "range",
+  "roi_origin": "See results/final/origins.csv (one-based)",
+  "input_params_sha256": "6621fc79e3232e8f0daed56ae09f2ad4ee2660c77a4c35c1acf8844e11d6cd8d",
+  "model": {
+    "weights": "guo_mask.pth",
+    "sha256": "d6b210b04dc9a74cbba610312f91641b07c9be3ff8267e1137fccd4ab4b8731b",
+    "adapter_sha256": "216284ed059bbaf9dabc4176d62db318b16f81d301bff5c9fa598ee95e24d3e1",
+    "device": "cpu",
+    "torch": "2.8.0+cpu"
+  },
+  "scipy": "1.16.3",
+  "sva_step": [
+    1,
+    1
+  ]
+}

@@ -1,0 +1,5 @@
+method,axis,pslr_db,islr_db,width_3db_px,width_3db_m,width_change_pct,reference_pixel_amp_change_db,reference_pixel_phase_error_deg,profile_peak_offset_px
+Original,azimuth,-13.2077924449586,-10.074308658495,3.52802484052989,NaN,0,0,0,0
+SVA,azimuth,-240,-240,3.52802484052989,NaN,0,0,0,0
+Original,range,-13.1654886029752,-10.0703679886804,3.55096258258518,NaN,0,0,0,0
+SVA,range,-240,-240,3.55096258258518,NaN,0,0,0,0

@@ -1,0 +1,4 @@
+roi,first_row,first_col,last_row,last_col,complex_samples,max_error
+1,18408,8395,18919,8906,262144,0
+2,35147,4332,35658,4843,262144,0
+3,15809,9149,16320,9660,262144,0
