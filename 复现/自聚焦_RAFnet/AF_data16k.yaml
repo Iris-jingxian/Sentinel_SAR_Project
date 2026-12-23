@@ -1,0 +1,5 @@
+SAR_AF_DATA_PATH: "../数据/"
+filenames: ['AF_test_sample.h5', 'AF_test_sample.h5', 'AF_test_sample.h5']
+trainid: [0]
+validid: [1]
+testid: [2]

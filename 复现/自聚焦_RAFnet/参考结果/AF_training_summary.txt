@@ -1,0 +1,6 @@
+=== Training Final Best Results ===
+best_train_loss: 10.368466134369374
+best_valid_loss: 10.351304740905762
+best_test_loss: 10.360752429962158
+total_epochs: 50
+loss_type: Entropy
