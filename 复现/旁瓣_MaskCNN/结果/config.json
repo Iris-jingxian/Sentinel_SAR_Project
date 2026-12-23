@@ -1,0 +1,20 @@
+{
+  "python": "3.13.7",
+  "numpy": "2.3.4",
+  "torch": "2.8.0+cpu",
+  "train": [
+    4096,
+    7701
+  ],
+  "validation": [
+    768,
+    7702
+  ],
+  "test": [
+    768,
+    7703
+  ],
+  "device": "cpu",
+  "epochs": 30,
+  "parameters": 1609
+}
