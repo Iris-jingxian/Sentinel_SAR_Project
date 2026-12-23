@@ -1,0 +1,13 @@
+﻿axis,metric,Original,SVA,Network,network_status
+range,pslr_db,-13.16548860297521,-240.0,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+range,islr_db,-10.070367988680358,-240.0,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+range,width_3db_px,3.5509625825851785,3.5509625825851785,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+range,width_change_pct,0.0,0.0,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+range,reference_pixel_amp_change_db,0.0,0.0,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+range,reference_pixel_phase_error_deg,0.0,0.0,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+azimuth,pslr_db,-13.207792444958615,-240.0,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+azimuth,islr_db,-10.074308658495031,-240.0,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+azimuth,width_3db_px,3.528024840529895,3.528024840529895,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+azimuth,width_change_pct,0.0,0.0,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+azimuth,reference_pixel_amp_change_db,0.0,0.0,NA,NOT_RUN_NO_TRAINED_WEIGHTS
+azimuth,reference_pixel_phase_error_deg,0.0,0.0,NA,NOT_RUN_NO_TRAINED_WEIGHTS

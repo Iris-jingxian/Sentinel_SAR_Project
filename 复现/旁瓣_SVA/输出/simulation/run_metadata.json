@@ -1,0 +1,51 @@
+{
+  "source": "synthetic ideal sinc PSF; not Sentinel-1 or paper reproduction",
+  "shape": [
+    512,
+    512
+  ],
+  "step": [
+    4,
+    4
+  ],
+  "center_zero_based": [
+    255.25,
+    256.35
+  ],
+  "point_zero_based": [
+    255,
+    256
+  ],
+  "gate_zero_based_inclusive": [
+    [
+      252,
+      259
+    ],
+    [
+      253,
+      260
+    ]
+  ],
+  "profile_half_span": 48,
+  "row_axis": "azimuth",
+  "numeric_floor_db": -240,
+  "sva_implementation": "Python complex joint-weight separable columns then rows",
+  "matlab_execution": "not run by Python driver",
+  "network": "NOT_RUN: no trained model supplied",
+  "timings_s_single_run": {
+    "SVA": 0.02317550001316704
+  },
+  "python": "3.11.7",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "self_tests": [
+    "magnitude_nonincrease",
+    "global_phase_equivariance",
+    "scale_equivariance",
+    "zero_input",
+    "isolated_impulse",
+    "scalar_oracle"
+  ],
+  "weak_threshold_db": -35,
+  "weak_amplitude_tolerance_db": 3
+}

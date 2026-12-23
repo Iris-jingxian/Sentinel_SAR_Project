@@ -1,0 +1,28 @@
+{
+  "numerical_unit_tests": [
+    "magnitude_nonincrease",
+    "global_phase_equivariance",
+    "scale_equivariance",
+    "zero_input",
+    "isolated_impulse",
+    "scalar_oracle"
+  ],
+  "cpu_adapter_smoke": {
+    "status": "PASS",
+    "model": "temporary identity ONLY, not trained",
+    "shape": [
+      512,
+      512
+    ],
+    "max_abs_error": 3.141634961840452e-08
+  },
+  "cpu_cli_smoke": {
+    "status": "PASS",
+    "fixture": "synthetic array + identity only"
+  },
+  "roi_pipeline_smoke": {
+    "status": "PASS",
+    "fixture": "synthetic input + temporary identity, no real ROI"
+  },
+  "missing_weight_rejection": "PASS"
+}
