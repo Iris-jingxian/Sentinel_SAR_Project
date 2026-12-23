@@ -1,0 +1,6 @@
+﻿sample_id,strength,corr_with_clean,alpha2_est,alpha3_est
+sim_phase_ROI_1_complex_0000,weak,0.999773,-0.192546,0.003075
+sim_phase_ROI_1_complex_0001,medium,0.983772,-0.565136,0.027537
+sim_phase_ROI_1_complex_0002,strong,0.975748,-1.374244,-0.034136
+sim_phase_ROI_1_complex_0003,weak,0.999807,-0.301086,-0.002943
+sim_phase_ROI_1_complex_0004,medium,0.980663,0.735029,-0.030245
