@@ -1,0 +1,43 @@
+{
+  "sample_id": "sim_phase_ROI_1_complex_0007",
+  "scene_id": "sim_phase_ROI_1_complex",
+  "source_image": "data\\ROIs\\ROI_1_complex.mat",
+  "shape": [
+    512,
+    512
+  ],
+  "azimuth_axis": 1,
+  "order": 7,
+  "alpha": [
+    -0.4620930500987784,
+    0.02183686372975185,
+    -0.0002062479004249291,
+    -0.0004080114620967711,
+    -2.7950533473781014e-05,
+    5.897125131850152e-06
+  ],
+  "dfc_equivalent": [
+    -6.959038697765668e-05,
+    4.0357103266399484e-08,
+    -4.677665538169393e-12,
+    -1.1355908920416886e-13,
+    -9.546618015703912e-17,
+    2.471779322760122e-19
+  ],
+  "alpha_orders": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "peak_qpe_rad": 4.560675600967708,
+  "phase_rms_rad": 2.066086777441149,
+  "defocus_strength": "medium",
+  "snr_db": null,
+  "seed": 2026,
+  "dtype": "complex64",
+  "label_type": "poly_coeff",
+  "clean_path": "data\\sim\\defocus\\unified\\sim_phase_ROI_1_complex\\clean.mat"
+}
